@@ -1,0 +1,27 @@
+Mando Moderno v1.5: mod de mando para Crysis
+============================================
+Mando de Xbox. Crysis 1.2.1 en español.
+https://github.com/iReported504/crysis-modern-gamepad
+
+
+Instalar
+--------
+Con el juego cerrado, copia todo el contenido de esta carpeta en la
+carpeta de Crysis (la que tiene Bin32, Bin64 y Game).
+
+
+Opciones
+--------
+Las opciones están en MandoModerno.ini, en la carpeta de Crysis. Las
+tres vienen activadas (1). Si prefieres mantener pulsado el botón, como
+en el juego original, pon 0 en esa opción del archivo.
+
+Ejemplo: para apuntar manteniendo LT, abre MandoModerno.ini con el Bloc
+de notas, cambia ApuntarConUnToque=1 por ApuntarConUnToque=0 y guarda.
+El cambio se aplica la próxima vez que abras el juego.
+
+
+¿Cómo desinstalar el mod?
+-------------------------
+Con el juego cerrado, abre Desinstalador_Mod_Mando_Moderno.bat. Este solo
+borra los archivos del mod y deja el juego como estaba.
