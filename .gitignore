@@ -1,0 +1,8 @@
+# Build outputs (tools/build.py, tools/prepare_release.py, filter/build.bat)
+Mod/
+release/
+filter/build/
+__pycache__/
+*.pyc
+package/playstation/texture_preview.png
+dev/
