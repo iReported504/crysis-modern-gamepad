@@ -28,7 +28,7 @@ mira [Mando de PlayStation](#mando-de-playstation).
 
 ### Compatibilidad
 
-- Probado en 32 y 64 bits.
+- Probado en la versión de GOG (1.2.1), en 32 y 64 bits.
 - La versión PlayStation fue probada con un mando de PS4 (DualShock 4).
 - No probado con las versiones de Steam, EA App o disco, ni con versiones anteriores a la 1.2.1.
 - No sirve para Crysis Warhead ni para Crysis Remastered.
@@ -49,7 +49,7 @@ Cuatro zips en [Releases](https://github.com/iReported504/crysis-modern-gamepad/
 ### Mando de PlayStation
 
 Crysis solo reconoce mandos tipo Xbox. Conecta el mando con un programa que lo haga pasar por uno de
-Xbox: DS4Windows (mandos de PS4 y PS5), DS5Windows (mandos de PS5) o Steam Input. Usa solo uno a la
+Xbox: DS4Windows (mandos de PS4 y PS5), DSX / DualSenseX (mandos de PS5) o Steam Input. Usa solo uno a la
 vez.
 
 Con un mando de PS5 (DualSense) debería funcionar igual, pero no está probado.
@@ -95,10 +95,11 @@ python tools\prepare_release.py
 
 ### Aviso legal
 
-Crysis es de Crytek y Electronic Arts. Este mod no está afiliado a ellas. Los `.pak` del mod incluyen
-archivos del juego modificados y solo funcionan con el juego. PlayStation es una marca de Sony y Xbox,
-de Microsoft. El código usa la licencia MIT (`LICENSE`); los archivos del juego dentro de los `.pak`
-siguen siendo de Crytek y Electronic Arts.
+Este es un mod gratuito, no oficial y sin fines de lucro, sin afiliación, patrocinio ni respaldo de Crytek GmbH ni de Electronic Arts Inc. *Crysis*, sus activos y marcas relacionadas son propiedad exclusiva de Crytek GmbH y Electronic Arts Inc.
+
+Este proyecto no distribuye el juego y requiere una copia legítima de *Crysis* (2007) para funcionar. El código fuente original de este repositorio se publica bajo la licencia MIT ([`LICENSE`](LICENSE)); cualquier recurso o elemento perteneciente al juego sigue siendo propiedad de sus respectivos titulares.
+
+Este software se ofrece «tal cual», sin garantías de ningún tipo y bajo tu propia responsabilidad. PlayStation es una marca registrada de Sony Interactive Entertainment Inc., y Xbox es una marca registrada de Microsoft Corporation. Si eres titular de derechos y deseas solicitar la retirada de algún contenido, abre un issue o contáctame para atenderlo de inmediato.
 
 <a id="english"></a>
 
@@ -118,7 +119,7 @@ buttons. It doesn't add PlayStation controller support: to connect the controlle
 
 ### Compatibility
 
-- Tested on 32-bit and 64-bit.
+- Tested on the GOG version (1.2.1), on 32-bit and 64-bit.
 - The PlayStation version was tested with a PS4 controller (DualShock 4).
 - Not tested with the Steam, EA App or disc versions, or with versions older than 1.2.1.
 - It doesn't work with Crysis Warhead or Crysis Remastered.
@@ -139,7 +140,7 @@ There are four zips in [Releases](https://github.com/iReported504/crysis-modern-
 ### PlayStation controller
 
 Crysis only supports Xbox-style controllers. Connect the controller through a program that makes it
-show up as an Xbox controller: DS4Windows (PS4 and PS5 controllers), DS5Windows (PS5 controllers) or
+show up as an Xbox controller: DS4Windows (PS4 and PS5 controllers), DSX / DualSenseX (PS5 controllers) or
 Steam Input. Use only one of them at a time.
 
 A PS5 controller (DualSense) should work the same way, but it hasn't been tested.
@@ -185,7 +186,8 @@ python tools\prepare_release.py
 
 ### Legal
 
-Crysis belongs to Crytek and Electronic Arts. This mod isn't affiliated with them. The mod's `.pak`
-files include modified game files and only work if you have the game. PlayStation is a trademark of
-Sony, and Xbox is a trademark of Microsoft. The code is under the MIT license (`LICENSE`); the game files inside the `.pak`
-files still belong to Crytek and Electronic Arts.
+This is a free, unofficial, non-commercial mod and is not affiliated with, sponsored by, or endorsed by Crytek GmbH or Electronic Arts Inc. *Crysis* and all related assets and trademarks are the exclusive property of Crytek GmbH and Electronic Arts Inc.
+
+This project does not distribute the game and requires a legitimate copy of *Crysis* (2007) to work. Original source code in this repository is licensed under the MIT License ([`LICENSE`](LICENSE)); any game-related resources or assets remain the property of their respective copyright holders.
+
+This software is provided "as is", without warranty of any kind, at your own risk. PlayStation is a registered trademark of Sony Interactive Entertainment Inc., and Xbox is a registered trademark of Microsoft Corporation. If you are a rights holder and wish to request the removal of any content, please open an issue or contact me and it will be addressed promptly.
